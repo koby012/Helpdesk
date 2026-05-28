@@ -1,0 +1,75 @@
+{
+  "RuntimeVersion": "11.10.0",
+  "ProjectID": "1228ef1c-36ff-46fd-96d4-7ac18861c332",
+  "ProjectName": "Helpdesk",
+  "ModelVersion": "unversioned",
+  "Description": "",
+  "AdminUser": "MxAdmin",
+  "AdminRole": "8dd52bfa-6d7e-453b-b506-303c0a3d9567",
+  "JavaVersion": 21,
+  "Roles": {
+    "8dd52bfa-6d7e-453b-b506-303c0a3d9567": {
+      "Name": "Administrator",
+      "ManageableRoles": [
+        "8dd52bfa-6d7e-453b-b506-303c0a3d9567",
+        "53f5d6fa-6da9-4a71-b011-454ec052cce8",
+        "1e4a29d5-dc86-45ab-b524-a5911344dfb1",
+        "d05aff84-d8b5-4c77-bd2a-1121ffceb403",
+        "ebd13fbd-8a9b-47cf-a778-c1a181130778"
+      ]
+    },
+    "53f5d6fa-6da9-4a71-b011-454ec052cce8": {
+      "Name": "User"
+    },
+    "1e4a29d5-dc86-45ab-b524-a5911344dfb1": {
+      "Name": "Customer"
+    },
+    "d05aff84-d8b5-4c77-bd2a-1121ffceb403": {
+      "Name": "Agent"
+    },
+    "ebd13fbd-8a9b-47cf-a778-c1a181130778": {
+      "Name": "Manager"
+    }
+  },
+  "Constants": [
+    {
+      "Name": "HD.SLA_CRITICAL_HOURS",
+      "Type": "Integer",
+      "Description": "SLA deadline in hours for Critical-priority tickets. Configure shorter per environment.",
+      "DefaultValue": "2"
+    },
+    {
+      "Name": "HD.SLA_HIGH_HOURS",
+      "Type": "Integer",
+      "Description": "SLA deadline in hours for High-priority tickets.",
+      "DefaultValue": "8"
+    },
+    {
+      "Name": "FeedbackModule.LocalStorageKey",
+      "Type": "String",
+      "Description": "",
+      "DefaultValue": "mxfeedback-form-data"
+    }
+  ],
+  "ScheduledEvents": [],
+  "Languages": [
+    "en_US"
+  ],
+  "RequestHandlers": [
+    {
+      "Name": "/api/",
+      "DefaultEnabled": true,
+      "MatchExactly": false
+    },
+    {
+      "Name": "/link/",
+      "DefaultEnabled": true,
+      "MatchExactly": false
+    },
+    {
+      "Name": "/p/",
+      "DefaultEnabled": false,
+      "MatchExactly": false
+    }
+  ]
+}

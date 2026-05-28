@@ -1,0 +1,26 @@
+{
+  "env": {
+    "MXCLI_QUIET": "1"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(./mxcli:*)",
+      "Bash(./mxcli *)",
+      "Bash(./mxcli.exe)",
+      "Bash(./mxcli.exe *)",
+      "Bash(find *)",
+      "Bash(grep *)",
+      "Bash(grep -r*)",
+      "Bash(ls *)",
+      "Bash(ls)",
+      "Bash(git status)",
+      "Bash(git log *)",
+      "Bash(git diff *)",
+      "Bash(git diff)",
+      "Bash(playwright-cli:*)",
+      "Bash(playwright-cli *)",
+      "Bash(./mxcli.exe exec *)",
+      "Bash(docker compose *)"
+    ]
+  }
+}
